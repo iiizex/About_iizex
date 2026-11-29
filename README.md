@@ -152,7 +152,7 @@ A desktop app with user login/registration, a category-based quiz (Sport, Religi
 **Web app — vanilla HTML, CSS & JavaScript**
 A responsive calculator with a clean hardware-inspired design and a working JavaScript engine: addition, subtraction, multiplication, division, percentages and decimals, with a live operation history above the result, readable number formatting, floating-point error handling (0.1 + 0.2 = 0.3) and a division-by-zero error. Includes full keyboard support (numbers, operators, Enter, Backspace, Escape). Built with no libraries or frameworks.
 `HTML` `CSS` `JavaScript` `UI Design`
-🔗 [View on GitHub](https://github.com/iiizex/calculator)
+
 
 </td>
 </tr>
